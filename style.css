@@ -70,9 +70,14 @@ footer {
   color: white;
   padding: 55px 0;
 }
+
 .div-button {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
   padding-top: 50px;
 }
+
 .btn {
   padding: 12px 30px;
   font-weight: bold;
