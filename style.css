@@ -27,6 +27,8 @@ footer {
 
 main {
   border: 2px solid rgb(0, 255, 55);
+  max-width: 1200px;
+  margin: 0 auto;
 }
 .pp-works-content {
   border: 2px solid rgb(212, 0, 255);
