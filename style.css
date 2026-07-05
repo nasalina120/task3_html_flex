@@ -1,0 +1,59 @@
+* {
+  box-sizing: border-box;
+}
+
+body,
+header,
+footer {
+  width: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+
+  height: 100%;
+}
+
+header {
+  border: 2px solid red;
+}
+
+main {
+  border: 2px solid rgb(0, 255, 55);
+}
+
+footer {
+  border: 2px solid rgb(0, 106, 255);
+}
+
+.center-container {
+  min-width: 470px;
+  margin: 0 auto;
+  padding: 20px 40px;
+}
+
+.header-content {
+  justify-content: space-between;
+  align-items: center;
+}
+
+.image-logo {
+  width: auto;
+  height: 60px;
+  object-fit: contain;
+}
+
+.header-content,
+.nav-header {
+  display: flex;
+}
+
+.nav-header {
+  gap: 30px;
+}
+
+.link {
+  text-decoration: none;
+  color: #252b42;
+}
