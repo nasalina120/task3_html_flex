@@ -5,7 +5,6 @@
 body,
 footer,
 main {
-  height: 100%;
   width: 100%;
   font-family: "Montserrat", sans-serif;
   text-align: center;
@@ -14,6 +13,7 @@ main {
 body {
   display: flex;
   flex-direction: column;
+  min-height: 100vh;
 }
 
 header {
@@ -22,6 +22,7 @@ header {
 
 footer {
   border: 2px solid rgb(0, 106, 255);
+  margin-top: auto;
 }
 
 main {
@@ -75,6 +76,7 @@ main {
   background-color: blue;
   background-image: url(image/c3c9767951c51a7e2807a7d0fadb9f1c2a8b1ef6.jpg);
   background-size: cover;
+  background-position: center;
   justify-content: center;
   align-items: center;
   text-align: center;
@@ -200,4 +202,16 @@ h2,
 .text_or,
 h3 {
   font-weight: 700;
+}
+
+a {
+  text-decoration: none;
+  color: #5c5c5c;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
 }
