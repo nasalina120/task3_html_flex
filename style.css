@@ -3,10 +3,12 @@
 }
 
 body,
-footer {
+footer,
+main {
   height: 100%;
   width: 100%;
   font-family: "Montserrat", sans-serif;
+  text-align: center;
 }
 
 body {
@@ -18,18 +20,28 @@ header {
   border: 2px solid red;
 }
 
+footer {
+  border: 2px solid rgb(0, 106, 255);
+}
+
 main {
   border: 2px solid rgb(0, 255, 55);
 }
-
-footer {
-  border: 2px solid rgb(0, 106, 255);
+.pp-works-content {
+  border: 2px solid rgb(212, 0, 255);
+}
+.foto_create {
+  border: 2px solid rgb(255, 4, 96);
+}
+.create_an_account {
+  border: 2px solid rgb(231, 140, 186);
 }
 
 .center-container {
   min-width: 470px;
   margin: 0 auto;
   padding: 40px 60px;
+  background-color: rgb(255, 255, 211);
 }
 
 .header-content {
@@ -116,4 +128,76 @@ p {
 
 p {
   line-height: 38px;
+}
+
+.section_H_t_app_works {
+  width: 100%;
+}
+
+.app-works-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.foto_create {
+  width: 45%;
+
+  min-width: 300px;
+  margin: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.foto-tel-create {
+  max-width: 100%;
+}
+
+.foto-tel-create img {
+  max-width: 100%;
+  height: auto;
+}
+
+.create_an_account {
+  width: 45%;
+  min-width: 300px;
+  margin: 15px;
+  text-align: left;
+}
+
+h2 {
+  font-size: 2.5rem;
+  line-height: 44px;
+  color: #252b42;
+  margin-bottom: 20px;
+}
+
+.text_or {
+  font-size: 1.5rem;
+  color: #fa4a0c;
+  padding-bottom: 10px;
+}
+
+h3 {
+  font-size: 2.2rem;
+  line-height: 48px;
+  color: #252b42;
+  padding-bottom: 15px;
+}
+
+.text_desc {
+  font-size: 1.1rem;
+  line-height: 28px;
+  color: #737373;
+  font-weight: 500;
+}
+
+h2,
+.text_or,
+h3 {
+  font-weight: 700;
 }
