@@ -42,7 +42,6 @@ main {
   min-width: 470px;
   margin: 0 auto;
   padding: 40px 60px;
-  background-color: rgb(255, 255, 211);
 }
 
 .header-content {
@@ -112,6 +111,7 @@ main {
 h1 {
   font-size: 3.6rem;
   line-height: 80px;
+  padding: 5px;
 }
 
 h1,
@@ -122,6 +122,7 @@ h1,
 .p3,
 p {
   font-size: 1.5rem;
+  padding: 5px;
 }
 
 .p3 {
@@ -162,6 +163,7 @@ p {
 .foto-tel-create img {
   max-width: 100%;
   height: auto;
+  padding: 10px;
 }
 
 .create_an_account {
@@ -169,6 +171,7 @@ p {
   min-width: 300px;
   margin: 15px;
   text-align: left;
+  padding: 10px;
 }
 
 h2 {
