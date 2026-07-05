@@ -45,7 +45,8 @@ footer {
 }
 
 .header-content,
-.nav-header {
+.nav-header,
+.section-rest-app {
   display: flex;
 }
 
@@ -56,4 +57,33 @@ footer {
 .link {
   text-decoration: none;
   color: #252b42;
+  font-family: Montserrat;
+}
+
+.section-rest-app {
+  flex-direction: column;
+  background-color: blue;
+  background-image: url(image/c3c9767951c51a7e2807a7d0fadb9f1c2a8b1ef6.jpg);
+  background-size: cover;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+}
+
+.btn {
+  padding: 12px 30px;
+  font-weight: bold;
+  color: white;
+  border-radius: 30px;
+  font-weight: bold;
+}
+.button-or {
+  background-color: #fa4a0c;
+  border: none;
+}
+
+.button-bg {
+  background: none;
+  border: 2px solid white;
 }
